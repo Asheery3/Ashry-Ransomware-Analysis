@@ -1,0 +1,31 @@
+=== Memory Analysis Report ===
+
+OS: Windows 10 x64
+User: khaled
+Snapshot Time: 2026-05-08 12:16:24
+
+=== Suspicious Processes ===
+- powershell.exe (PID: 4772) launched from RuntimeBroker.exe (PID: 4136) - SUSPICIOUS
+
+=== Malicious Files Found ===
+- C:\Users\khaled\Desktop\samble\c34af1f1f238747d6839ce6857138e97d722443c4e2a794c072c236228ceaa07.exe
+- C:\Users\khaled\Desktop\samble\c34af1f1f238747d6839ce6857138e97d722443c4e2a794c072c236228ceaa07.zip
+- Hash (SHA256): c34af1f1f238747d6839ce6857138e97d722443c4
+
+=== Network Analysis (Wireshark) ===
+- Infected IP: 192.168.237.128
+- Hostname: LAPTOP-CT308A44
+- DNS Server: 192.168.237.1
+- Suspicious DNS queries to: localdomain.localdomain
+- SMB Host Announcements detected (WannaCry propagation behavior)
+- Protocols found: DNS, SMB, NetBIOS, MDNS
+
+=== Static Analysis (Ghidra) ===
+- File: wannacry_sample.exe
+- Format: Portable Executable (PE) x86
+- Internal Name: service.exe (masquerading as Windows service)
+- Original Filename: service.exe
+- MD5: e89445a2057a6fc0400ad30c786e02a6
+- SHA256: 146b1843a8c384b3732ed6f23e29c11e072096160efd3dd890d2023d6600ee4d
+- Compiler: CLI
+- Sections: .text, .rsrc, .reloc

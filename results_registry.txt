@@ -1,0 +1,31 @@
+Volatility 3 Framework 2.28.1
+
+Last Write Time	Hive Offset	Type	Key	Name	Data	Volatile
+
+-	0xb2014a49a000	Key	[NONAME]\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014a458000	Key	\REGISTRY\MACHINE\SYSTEM\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014a4f8000	Key	\REGISTRY\MACHINE\HARDWARE\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014a821000	Key	\SystemRoot\System32\Config\SECURITY\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014d16e000	Key	\SystemRoot\System32\Config\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014d00a000	Key	\REGISTRY\MACHINE\SAM\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014d16c000	Key	\SystemRoot\System32\Config\SOFTWARE\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014dbdb000	Key	\Device\HarddiskVolume1\EFI\Microsoft\Boot\BCD\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014e185000	Key	\??\C:\Windows\ServiceProfiles\NetworkService\NTUSER.DAT\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014e2c9000	Key	\SystemRoot\System32\Config\BBI\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014e315000	Key	\??\C:\Windows\ServiceProfiles\LocalService\NTUSER.DAT\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014f85e000	Key	\??\C:\Windows\AppCompat\Programs\Amcache.hve\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014f9d7000	Key	\??\C:\Users\khaled\ntuser.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014fc03000	Key	\??\C:\Users\khaled\AppData\Local\Microsoft\Windows\UsrClass.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb201505b1000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.StartMenuExperienceHost_10.0.19041.3636_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb201505d7000	Key	\??\C:\Users\khaled\AppData\Local\Packages\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\Settings\settings.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb20150628000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.Search_1.14.10.19041_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2015076a000	Key	\??\C:\Users\khaled\AppData\Local\Packages\Microsoft.Windows.Search_cw5n1h2txyewy\Settings\settings.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb20150942000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.SkypeApp_14.53.77.0_x64__kzf8qxf38zg5c\ActivationStore.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb20150fe2000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.WindowsStore_11910.1002.5.0_x64__8wekyb3d8bbwe\ActivationStore.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb20150fe7000	Key	\??\C:\Users\khaled\AppData\Local\Packages\Microsoft.WindowsStore_8wekyb3d8bbwe\Settings\settings.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014df11000	Key	\REGISTRY\A\{FD5FC96C-4416-4CF1-985A-85F54B4C50E4}\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb2014fc50000	Key	\REGISTRY\A\{863569e3-1168-23ce-ce40-0e399e6bdeae}\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb20151967000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.CBS_1000.19053.1000.0_x64__cw5n1h2txyewy\ActivationStore.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb20151ac6000	Key	\??\C:\Users\khaled\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\Settings\settings.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb201523f8000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\windows.immersivecontrolpanel_10.0.2.1000_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
+-	0xb20152744000	Key	\??\C:\Users\khaled\AppData\Local\Packages\Microsoft.SkypeApp_kzf8qxf38zg5c\Settings\settings.dat\Software\Microsoft\Windows\CurrentVersion\Run	-	-	-
